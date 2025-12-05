@@ -1,0 +1,20 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "item/paper"
+  },
+  "overrides": [
+    {"predicate": {"custom_model_data": 1000}, "model": "item/chess/default/pawn_white"},
+    {"predicate": {"custom_model_data": 1001}, "model": "item/chess/default/pawn_black"},
+    {"predicate": {"custom_model_data": 1002}, "model": "item/chess/default/knight_white"},
+    {"predicate": {"custom_model_data": 1003}, "model": "item/chess/default/knight_black"},
+    {"predicate": {"custom_model_data": 1004}, "model": "item/chess/default/bishop_white"},
+    {"predicate": {"custom_model_data": 1005}, "model": "item/chess/default/bishop_black"},
+    {"predicate": {"custom_model_data": 1006}, "model": "item/chess/default/rook_white"},
+    {"predicate": {"custom_model_data": 1007}, "model": "item/chess/default/rook_black"},
+    {"predicate": {"custom_model_data": 1008}, "model": "item/chess/default/queen_white"},
+    {"predicate": {"custom_model_data": 1009}, "model": "item/chess/default/queen_black"},
+    {"predicate": {"custom_model_data": 1010}, "model": "item/chess/default/king_white"},
+    {"predicate": {"custom_model_data": 1011}, "model": "item/chess/default/king_black"}
+  ]
+}
